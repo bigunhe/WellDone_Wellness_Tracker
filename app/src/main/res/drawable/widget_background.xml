@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Widget background - rounded corners with white background
+Makes widget look like a card
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFFFFF"/>
+    <corners android:radius="16dp"/>
+    <stroke 
+        android:width="2dp"
+        android:color="@color/primary"/>
+</shape>
